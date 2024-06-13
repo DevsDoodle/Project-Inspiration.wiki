@@ -18,7 +18,7 @@ Deadline to ship is December 25th, which means that it has to be finished, teste
 Front-end (mobile): 
 > Start button (CTA)
 > Navigation
-> > Hamburger button 
+> > Hamburger button
 > > Gestures
 > > > Swipe left 
 > > > Swipe right
