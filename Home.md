@@ -7,7 +7,7 @@ Mission statement: “Inspiration” started out as an anniversary idea for my s
 
 Deadline to ship is December 25th, which means that it has to be finished, tested, and on the Android market by then.
 
-> I will have 10 pictures and 10 quotes (mock data → data on backend)
+* I will have 10 pictures and 10 quotes (mock data → data on backend)
 
 > Need a database for both (SQL [SQLite]) (Firebase → Own server)
 
