@@ -10,5 +10,5 @@
 * [Project Backlog](https://github.com/DevsDoodle/Project-Inspiration/wiki/Product-Backlog)
 * [Whiteboard Brainstorm](https://github.com/DevsDoodle/Project-Inspiration/wiki/Whiteboard-Brainstorm)
 
-### Online Tools
+### Tools Used
 * [Ai Logo Maker](https://www.logoai.com/logo-maker)
