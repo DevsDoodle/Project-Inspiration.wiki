@@ -9,7 +9,7 @@ Deadline to ship is December 25th, which means that it has to be finished, teste
 
 * I will have 10 pictures and 10 quotes (mock data → data on backend)
 
-> Need a database for both (SQL [SQLite]) (Firebase → Own server)
+* Need a database for both (SQL [SQLite]) (Firebase → Own server)
 
 > > Picture DB: One of the databases needs to be configured and optimized for HD pictures 
 
