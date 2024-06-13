@@ -18,7 +18,6 @@ Deadline to ship is December 25th, which means that it has to be finished, teste
 > > > Include metadata for source
 
 >>  Quotes DB: most of the quotes will be written by me
-
 > > > When using someone else's quote include the source and the author name in metadata.
 
 
