@@ -9,6 +9,7 @@
 # Far Future Feature Backlog
 | Product Name | Description | Status |
 |--------------|-------------|--------|
+|Hamburger Menu|Plan and develop hamburger menu||
 |Login Feature|Plan and develop login feature||
 |Web App|Plan and develop web app||
 
