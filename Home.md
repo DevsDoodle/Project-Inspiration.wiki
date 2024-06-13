@@ -46,14 +46,14 @@ Deadline to ship is December 25th, which means that it has to be finished, teste
 > > > > Need to define some filler colors for the quotes
 > > > > Toggling quotes on and off
 
-Backlog (add later): 
+> Backlog (add later): 
 > Login screen, and multi-factor authentication for a user.
 > Maybe a later feature to add a settings menu/control
 > Feature: to like and rate pictures/quotes
 > Feature: tap on the screen to speed through the pictures. 
 > Feature: Prompt the user that they can close the app if they need to. 
 > Admin page (Web app)
->>  Add and change DB data
+> >  Add and change DB data
 > > Configuration purposes
 > > Monitoring features for backend of the app
 > > > Security
