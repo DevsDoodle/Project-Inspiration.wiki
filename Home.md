@@ -37,14 +37,14 @@ Front-end (mobile):
 
 
 Front-end (web-app): 
->>  Welcome page
->>  Navigation 
-> > Login prompt
-> > Settings
-> > Fine control
-> > > Toggling images on and off
-> > > > Need to define some filler colors for the quotes
-> > > > Toggling quotes on and off
+>  Welcome page
+>  Navigation 
+> Login prompt
+> Settings
+> Fine control
+> > Toggling images on and off
+> > > Need to define some filler colors for the quotes
+> > > Toggling quotes on and off
 
 Backlog (add later): 
 > Login screen, and multi-factor authentication for a user.
